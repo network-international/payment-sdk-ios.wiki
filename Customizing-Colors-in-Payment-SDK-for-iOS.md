@@ -1,4 +1,4 @@
-> Warning: This feature is available in version 5.1.0, but it is still in its early stages. Users may encounter bugs and issues while using it.
+> Warning: This feature is available in version 5.1.2, but it is still in its early stages. Users may encounter bugs and issues while using it.
 
 
 The Payment SDK provides a convenient way for developers to customize the color scheme of the payment page to match their application's design. This guide outlines the steps to achieve color customization using the `SDKColors` class.
